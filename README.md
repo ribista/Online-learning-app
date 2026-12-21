@@ -1,5 +1,5 @@
 # Online-learning-app
 
-Figma link : https://www.figma.com/design/LDb0g8pDpDlb0h6ankbHfk/Online-learning-app?node-id=0-1&p=f&t=VYRhhf1heFk4I8dz-0
+Figma link : https://www.figma.com/design/WcuupVZiZ0ehNdLk0kWqhJ/online-learning-app?node-id=0-1&p=f&t=TeHcTG1vTFHF62Yp-0
 
-Prototype link : https://www.figma.com/proto/LDb0g8pDpDlb0h6ankbHfk/Online-learning-app?node-id=1-2&p=f&t=Ku5NAwuDoI81iz8D-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2
+Prototype link : https://www.figma.com/proto/WcuupVZiZ0ehNdLk0kWqhJ/online-learning-app?node-id=16-504&p=f&t=rKGLNPJLzim1W5do-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1
